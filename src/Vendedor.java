@@ -8,4 +8,5 @@ public class Vendedor extends Funcionario{
 
     
 }
-/*métodos Realizar venda ( incrementar o número de vendas quando acionado), Consultar vendas, Realizar login, Realizar logoff, alterar dados, alterar senha; */
+/*métodos Realizar venda ( incrementar o número de vendas quando acionado), Consultar vendas, 
+ */

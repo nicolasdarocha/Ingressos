@@ -6,4 +6,4 @@ public class Atendente extends Funcionario{
     }
 }
 /*métodos Receber pagamentos (onde o método recebe um valor que deve ser incrementado no valor em caixa), 
-Fechar o caixa, Realizar Login, Realizar logoff, alterar dados e alterar senha; */
+Fechar o caixa,  */
